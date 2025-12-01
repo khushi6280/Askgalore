@@ -1,0 +1,47 @@
+.primary-bg-color{
+	background: #F4F7FE;
+}
+
+.header2{
+  width: 1150px;
+  height: 97px;
+  opacity: 1;
+  padding-left: 30.79px;
+}
+
+.box{
+  width: 1150; 
+  height: 345px;
+  gap: 20px;
+  opacity: 1;
+  padding-left: 30.79px;
+  margin-top: 25px;
+}
+
+.cole{
+  width: 1150px;
+  height: 345px;
+  gap: 20px;
+  opacity: 1;
+  padding-left: 30.79px;
+}
+
+@media (max-width: 1200px) {
+  .header2, .box, .cole {
+    width: 100%;
+    max-width: 1150px; 
+  }
+}
+
+@media (max-width: 768px) {
+  .header2, .box, .cole {
+    height: auto; 
+  }
+}
+
+@media (max-width: 480px) {
+  .header2, .box, .cole {
+    width: 100%;
+    padding-left: 15px; 
+  }
+}

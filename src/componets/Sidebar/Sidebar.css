@@ -1,0 +1,28 @@
+.Sidebar{
+	width: 290px;
+	height: 1024px;
+	opacity: 1;
+	gap: 10px;
+}
+
+
+@media (max-width: 1200px) {
+  .Sidebar {
+    width: 25%; 
+    height: auto; 
+  }
+}
+
+@media (max-width: 768px) {
+  .Sidebar {
+    width: 40%; 
+    height: auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .Sidebar {
+    width: 100%; 
+    height: auto;
+  }
+}

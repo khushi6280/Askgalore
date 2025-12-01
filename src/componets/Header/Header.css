@@ -1,0 +1,56 @@
+.hi {
+  color: #707eae;
+}
+
+.header {
+  font-weight: 700;
+  font-size: 34px;
+  line-height: 42px;
+  letter-spacing: -2%;
+  color: #2b3674;
+}
+
+.Search {
+  width: 341px;
+  height: 46px;
+  border-radius: 10px;
+  background: #ffffff;
+  margin-top: 20px;
+  left: 1062px; 
+  color: #8f9bba;
+}
+
+
+@media (max-width: 1200px) {
+  .Search {
+    width: 90%; 
+    left: auto; 
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+@media (max-width: 768px) {
+  .header {
+    font-size: 28px; 
+    line-height: 36px;
+  }
+
+  .Search {
+    width: 95%; 
+    margin-top: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .header {
+    font-size: 24px;
+    line-height: 32px;
+  }
+
+  .Search {
+    width: 100%; 
+    margin-top: 10px;
+    left: 0;
+  }
+}
